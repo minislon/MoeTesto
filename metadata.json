@@ -1,0 +1,5 @@
+{
+  "name": "Pizza Dough Calculator",
+  "description": "A tool to recalculate pizza dough ingredients for a specific number of pizzas based on a base recipe.",
+  "requestFramePermissions": []
+}
